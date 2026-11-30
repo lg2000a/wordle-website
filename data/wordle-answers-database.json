@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-11-27",
-    "total_answers": 690,
+    "last_updated": "2026-11-28",
+    "total_answers": 691,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4143,6 +4143,12 @@
       "wordleNumber": 1987,
       "date": "2026-11-27",
       "answer": "SHEAF",
+      "difficulty": "medium"
+    },
+    "1988": {
+      "wordleNumber": 1988,
+      "date": "2026-11-28",
+      "answer": "WOOZY",
       "difficulty": "medium"
     }
   }
