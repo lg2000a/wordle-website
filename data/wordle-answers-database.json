@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28",
-    "total_answers": 691,
+    "last_updated": "2026-11-30",
+    "total_answers": 692,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4149,6 +4149,12 @@
       "wordleNumber": 1988,
       "date": "2026-11-28",
       "answer": "WOOZY",
+      "difficulty": "medium"
+    },
+    "1990": {
+      "wordleNumber": 1990,
+      "date": "2026-11-30",
+      "answer": "WORTH",
       "difficulty": "medium"
     }
   }
