@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-02",
-    "total_answers": 694,
+    "last_updated": "2026-12-03",
+    "total_answers": 695,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4167,6 +4167,12 @@
       "wordleNumber": 1992,
       "date": "2026-12-02",
       "answer": "DORKY",
+      "difficulty": "medium"
+    },
+    "1993": {
+      "wordleNumber": 1993,
+      "date": "2026-12-03",
+      "answer": "RADAR",
       "difficulty": "medium"
     }
   }
