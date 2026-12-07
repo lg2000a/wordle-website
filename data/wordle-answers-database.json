@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04",
-    "total_answers": 696,
+    "last_updated": "2026-12-06",
+    "total_answers": 697,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4179,6 +4179,12 @@
       "wordleNumber": 1994,
       "date": "2026-12-04",
       "answer": "FIGHT",
+      "difficulty": "medium"
+    },
+    "1996": {
+      "wordleNumber": 1996,
+      "date": "2026-12-06",
+      "answer": "RALLY",
       "difficulty": "medium"
     }
   }
