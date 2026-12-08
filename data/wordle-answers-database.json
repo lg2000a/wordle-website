@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06",
-    "total_answers": 697,
+    "last_updated": "2026-12-07",
+    "total_answers": 698,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4185,6 +4185,12 @@
       "wordleNumber": 1996,
       "date": "2026-12-06",
       "answer": "RALLY",
+      "difficulty": "medium"
+    },
+    "1997": {
+      "wordleNumber": 1997,
+      "date": "2026-12-07",
+      "answer": "DIODE",
       "difficulty": "medium"
     }
   }
