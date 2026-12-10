@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08",
-    "total_answers": 699,
+    "last_updated": "2026-12-09",
+    "total_answers": 700,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4197,6 +4197,12 @@
       "wordleNumber": 1998,
       "date": "2026-12-08",
       "answer": "SMOKY",
+      "difficulty": "medium"
+    },
+    "1999": {
+      "wordleNumber": 1999,
+      "date": "2026-12-09",
+      "answer": "QUIET",
       "difficulty": "medium"
     }
   }
