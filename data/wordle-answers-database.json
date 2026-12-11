@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-09",
-    "total_answers": 700,
+    "last_updated": "2026-12-10",
+    "total_answers": 701,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4203,6 +4203,12 @@
       "wordleNumber": 1999,
       "date": "2026-12-09",
       "answer": "QUIET",
+      "difficulty": "medium"
+    },
+    "2000": {
+      "wordleNumber": 2000,
+      "date": "2026-12-10",
+      "answer": "SAPPY",
       "difficulty": "medium"
     }
   }
