@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-12",
-    "total_answers": 703,
+    "last_updated": "2026-12-13",
+    "total_answers": 704,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4221,6 +4221,12 @@
       "wordleNumber": 2002,
       "date": "2026-12-12",
       "answer": "AGAVE",
+      "difficulty": "medium"
+    },
+    "2003": {
+      "wordleNumber": 2003,
+      "date": "2026-12-13",
+      "answer": "REMAP",
       "difficulty": "medium"
     }
   }
