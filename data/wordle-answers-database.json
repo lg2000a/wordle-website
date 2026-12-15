@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-13",
-    "total_answers": 704,
+    "last_updated": "2026-12-14",
+    "total_answers": 705,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4227,6 +4227,12 @@
       "wordleNumber": 2003,
       "date": "2026-12-13",
       "answer": "REMAP",
+      "difficulty": "medium"
+    },
+    "2004": {
+      "wordleNumber": 2004,
+      "date": "2026-12-14",
+      "answer": "VISTA",
       "difficulty": "medium"
     }
   }
