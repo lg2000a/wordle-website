@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14",
-    "total_answers": 705,
+    "last_updated": "2026-12-15",
+    "total_answers": 706,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4233,6 +4233,12 @@
       "wordleNumber": 2004,
       "date": "2026-12-14",
       "answer": "VISTA",
+      "difficulty": "medium"
+    },
+    "2005": {
+      "wordleNumber": 2005,
+      "date": "2026-12-15",
+      "answer": "AFIRE",
       "difficulty": "medium"
     }
   }
