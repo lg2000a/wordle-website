@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15",
-    "total_answers": 706,
+    "last_updated": "2026-12-16",
+    "total_answers": 707,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4239,6 +4239,12 @@
       "wordleNumber": 2005,
       "date": "2026-12-15",
       "answer": "AFIRE",
+      "difficulty": "medium"
+    },
+    "2006": {
+      "wordleNumber": 2006,
+      "date": "2026-12-16",
+      "answer": "LAYUP",
       "difficulty": "medium"
     }
   }
