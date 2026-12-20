@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17",
-    "total_answers": 708,
+    "last_updated": "2026-12-18",
+    "total_answers": 709,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4251,6 +4251,12 @@
       "wordleNumber": 2007,
       "date": "2026-12-17",
       "answer": "VROOM",
+      "difficulty": "medium"
+    },
+    "2008": {
+      "wordleNumber": 2008,
+      "date": "2026-12-18",
+      "answer": "TREAD",
       "difficulty": "medium"
     }
   }
