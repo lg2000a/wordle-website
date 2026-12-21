@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18",
-    "total_answers": 709,
+    "last_updated": "2026-12-19",
+    "total_answers": 710,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4257,6 +4257,12 @@
       "wordleNumber": 2008,
       "date": "2026-12-18",
       "answer": "TREAD",
+      "difficulty": "medium"
+    },
+    "2009": {
+      "wordleNumber": 2009,
+      "date": "2026-12-19",
+      "answer": "STUCK",
       "difficulty": "medium"
     }
   }
