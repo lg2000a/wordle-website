@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-19",
-    "total_answers": 710,
+    "last_updated": "2026-12-20",
+    "total_answers": 711,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4263,6 +4263,12 @@
       "wordleNumber": 2009,
       "date": "2026-12-19",
       "answer": "STUCK",
+      "difficulty": "medium"
+    },
+    "2010": {
+      "wordleNumber": 2010,
+      "date": "2026-12-20",
+      "answer": "NEXUS",
       "difficulty": "medium"
     }
   }
