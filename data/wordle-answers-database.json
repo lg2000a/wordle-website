@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23",
-    "total_answers": 714,
+    "last_updated": "2026-12-24",
+    "total_answers": 715,
     "data_format_version": "1.0"
   },
   "answers": {
@@ -4287,6 +4287,12 @@
       "wordleNumber": 2013,
       "date": "2026-12-23",
       "answer": "HEDGE",
+      "difficulty": "medium"
+    },
+    "2014": {
+      "wordleNumber": 2014,
+      "date": "2026-12-24",
+      "answer": "ABODE",
       "difficulty": "medium"
     }
   }
